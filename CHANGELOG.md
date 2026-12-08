@@ -58,3 +58,7 @@ Correction after repository verification: the teaching standard had been describ
 ## 2026-12-08 — Retrospective CSCM445 coursework checkpoint
 
 Student requested a dedicated folder and commit of work to date. Recorded coursework-specific learning notes, original teaching code examples, research bibliography, experimental design, and retrospective dated session records. No change to official syllabus, weekly allocation, or mastery criteria. Official topic statuses remain unchanged because no independent gate evidence was established; known earlier state discrepancies are not silently promoted. Public repo: supplied notebooks, datasets and coursework materials not redistributed.
+
+## 2026-12-08 — Coursework contemporary literature policy
+
+Authorized by learner instruction to focus research on peer-reviewed articles from 2020 onwards and commit the bibliography. Updated the coursework reading list and selection criteria, retained pre-2020 foundations/historical context separately, mapped the two supplied textbooks, and recorded that independent journal reading and appraisal are outside the 20-hour core coursework limit. Candidate metadata and full-text claims still require appraisal. No syllabus, timetable, mastery status or implementation changes.

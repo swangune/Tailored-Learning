@@ -19,7 +19,7 @@ The seven-class requirement and CNN requirement are supplied coursework requirem
 - [Block normalisation and next lesson](03-hog-normalisation.md)
 - [Notebook adaptation and implementation plan](04-implementation.md)
 - [Scientific experiments and academic report](05-experimental-design.md)
-- [Annotated research bibliography](06-literature.md)
+- [Contemporary research bibliography and foundational textbook references](06-literature.md)
 - [Learning checkpoint and mastery evidence](07-learning-checkpoint.md)
 
 ## Resume here
@@ -27,3 +27,6 @@ Calculate the norm of [6, 8, 0], normalise the vector, verify its unit norm, the
 
 ## Source and distribution
 Original learning notes and small original teaching snippets only. The supplied coursework brief, university notebooks, datasets and textbook PDFs are intentionally not copied into this public repository; obtain them from the original authorised source. Dataset identity is not yet confirmed. No full models have been trained or evaluated.
+
+## Literature policy
+The learner has specified peer-reviewed contemporary research from 2020 onwards, prioritising recent relevant evidence. Older original algorithm papers and textbooks are retained for theory/attribution; historical studies are not contemporary benchmarks. Independent journal reading and critical appraisal are outside the 20-hour core coursework ceiling. See [literature](06-literature.md) for candidate references, selection criteria and appraisal requirements.
