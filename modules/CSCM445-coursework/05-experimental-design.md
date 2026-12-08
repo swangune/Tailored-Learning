@@ -1,0 +1,30 @@
+# 5. Scientific investigation and journal-style report
+
+Provisional title: Comparative Evaluation of Handcrafted and Deep Learning Feature Representations for Aerial Land-Use Scene Classification.
+
+Research question: How do handcrafted, unsupervised learned and supervised learned feature representations influence aerial scene classification under limited training data?
+
+## Required tasks and proposed controlled comparison
+- HOG and CAE: same seven classes, same data splits, same SVM classifier family, comparable tuning budget. CAE trained only on appropriate training images for a controlled comparison. Test once after freezing choices.
+- CNN: all 21 classes as required. Direct accuracy comparison to seven-class tasks is confounded; optional separate seven-class CNN on matched splits if resources permit.
+- Optional PCA/LDA variants for HOG and CAE; retain only if useful. K-means/GMM are possible unsupervised alternatives but labels favour supervised classifiers; full covariance GMM is poorly conditioned when feature dimension exceeds available sample count.
+- Baseline vs optimised CNN: vary a limited number of factors, use validation performance and documented selection criteria. Resolution comparison is optional, not required.
+
+| Experiment | Features | Reduction | Predictor |
+|---|---|---|---|
+| 1A | HOG | None | SVM |
+| 1B/C | HOG | PCA/LDA | SVM |
+| 2A | CAE | None | SVM |
+| 2B/C | CAE | PCA/LDA | SVM |
+| 3A/B | CNN baseline/optimised | Integrated | Softmax |
+
+These are proposals, not completed experiments. Seven class identities, hyperparameters, final architectures, hardware and software environment remain open.
+
+## Evaluation and risks
+Report accuracy = correct predictions / total, per-class precision/recall/F1, macro F1 and confusion matrix with clear label ordering. Report feature dimensions, training/extraction/inference cost as relevant, CNN/CAE train-validation learning curves and reconstruction loss. Uniform random baselines: 1/7≈14.29%, 1/21≈4.76%. One prediction on the 70-image test set changes accuracy by 1/70≈1.43 percentage points; do not overinterpret small differences. Consider paired comparisons or uncertainty estimates if justified; never tune on test performance. Check spatial correlation, geographic leakage, class selection bias, low resolution and limited sample size. Published scores may use different splits, resolutions, external pretraining or augmentation; no direct leaderboard claims without comparable conditions.
+
+## Academic report
+Use IMRaD structure (adapt to assessment instructions): abstract; introduction and related work; mathematical and experimental methods; results; discussion; conclusion; references. Explain feature definitions, equations, implementation choices, reproducibility and limitations. Use relevant academic publications rather than citing tutor explanations. No claim of new algorithm or final performance. Read and verify original papers before making claims. Keep university-specific submission materials outside public repo.
+
+## Research log expectations
+Record dataset provenance, class mapping, exact split indices, preprocessing fit scope, model architecture and configuration, random seeds, software versions, metrics, computational conditions and experiment results as they become available. Maintain separate baseline and optimised models. The only measured descriptor result currently is the single-sample HOG shape/finite check.

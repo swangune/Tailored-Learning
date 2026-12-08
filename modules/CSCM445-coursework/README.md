@@ -1,0 +1,29 @@
+# Aerial land-use scene classification — CSCM445 coursework
+
+Retrospective learning checkpoint, 2026-12-08. This is a dedicated assessment track, not a replacement for the official syllabus or the governed timetable. Follow [AGENTS.md](../../AGENTS.md), [TEACHING_STANDARD.md](../../TEACHING_STANDARD.md) and [MASTERY.md](../../MASTERY.md).
+
+## Purpose
+Compare handcrafted and learned feature representations for aerial scene classification. Reuse established lab/library methods, but understand the concrete problem, mathematics, algorithm, implementation, verification and limitations before progressing.
+
+| Model | Representation | Classification task |
+|---|---|---|
+| 1 | Histogram of Oriented Gradients (HOG) | Seven selected classes; proposed SVM |
+| 2 | Convolutional autoencoder (CAE) latent features | Same seven classes; proposed SVM |
+| 3 | End-to-end convolutional neural network (CNN) | All 21 classes |
+
+The seven-class requirement and CNN requirement are supplied coursework requirements; the numbering of HOG versus CAE and shared SVM are our proposed experimental choices. PCA/LDA are optional. No results are claimed.
+
+## Index
+- [Data representation and preparation](01-data-preparation.md)
+- [HOG: mathematical foundations and exercises](02-hog-mathematics.md)
+- [Block normalisation and next lesson](03-hog-normalisation.md)
+- [Notebook adaptation and implementation plan](04-implementation.md)
+- [Scientific experiments and academic report](05-experimental-design.md)
+- [Annotated research bibliography](06-literature.md)
+- [Learning checkpoint and mastery evidence](07-learning-checkpoint.md)
+
+## Resume here
+Calculate the norm of [6, 8, 0], normalise the vector, verify its unit norm, then learn L2-Hys and undertake an unseen integrated HOG exercise. Next complete the stratified partition and feature extraction with the supplied notebook as implementation reference. Do not mark mastery complete yet.
+
+## Source and distribution
+Original learning notes and small original teaching snippets only. The supplied coursework brief, university notebooks, datasets and textbook PDFs are intentionally not copied into this public repository; obtain them from the original authorised source. Dataset identity is not yet confirmed. No full models have been trained or evaluated.

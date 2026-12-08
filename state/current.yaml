@@ -1,17 +1,19 @@
-current_date: 2026-10-07
-current_day: Wednesday
+current_date: 2026-12-08
+current_day: Tuesday
 academic_year: 2026-2027
-scheduled_module: "EG-M384 Engineering Simulation"
+scheduled_module: "FEM & Structural Dynamics"
 scheduled_module_status: locked_by_governed_weekly_timetable
-actual_session_module: "FEM & Structural Dynamics"
-actual_session_status: "learner_directed_off_schedule_continuation"
+actual_session_module: "CSCM445 Machine Learning"
+actual_session_status: "learner_directed_off_schedule_coursework_review"
 session_status: closed
-active_official_topic: "Isoparametric finite elements"
-active_official_order: 1
-active_foundation_bridge: null
-last_session_mode: "theory"
-last_session_record: "sessions/2026-10-07-FEM.md"
-last_governance_check: 2026-10-07
-next_session_mode: "review"
-next_action: "Independently reconstruct the linear 3-noded triangle milestone chain through Jacobian, B-matrix and element terms; complete an unseen transfer problem; if secure, proceed to MATLAB implementation and numerical integration."
-governance_note: "Wednesday remains governed for EG-M384 Engineering Simulation. This FEM session was a learner-directed continuation and does not alter TIMETABLE.md."
+# Official syllabus progression is not changed by coursework.
+active_official_topic: null
+active_official_order: null
+active_foundation_bridge: "Coursework image representation and HOG; assessment-specific, not a new syllabus item"
+last_session_mode: "review"
+last_session_record: "sessions/2026-12-08-CSCM445-coursework.md"
+last_governance_check: 2026-12-08
+next_session_mode: "theory"
+next_action: "For learner-directed coursework, resume norm of [6,8,0], L2-Hys, independent HOG transfer, then full split and HOG implementation. For scheduled study, resolve the official topic and evidence from progress and session history."
+governance_note: "Tuesday remains FEM. Coursework does not change official order or timetable. The prior FEM topic and pending review are retained in state/progress.csv and sessions/2026-10-07-FEM.md. Prior K-means implementation/mastery remains outstanding."
+coursework_track: "modules/CSCM445-coursework/README.md"

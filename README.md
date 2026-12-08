@@ -67,3 +67,7 @@ Sections labelled **Official syllabus** are derived from the material supplied b
 - Friday — FEM & Structural Dynamics
 
 This implements the student rule that programming-heavy modules receive two days per week and other modules one day per week.
+
+## Coursework learning track
+
+- [CSCM445 aerial land-use scene classification](modules/CSCM445-coursework/README.md) — learner-directed assessment notes, mathematical derivations, implementation and research plan. Does not alter official syllabus order or timetable.

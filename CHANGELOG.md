@@ -54,3 +54,7 @@ Correction after repository verification: the teaching standard had been describ
 - Updated `AGENTS.md` so tutors must read and apply it automatically at study-session start.
 - Updated `GOVERNANCE.md` with teaching-standard authority.
 - Updated `README.md` to include the teaching standard and session-history controller in the repository map/source hierarchy.
+
+## 2026-12-08 — Retrospective CSCM445 coursework checkpoint
+
+Student requested a dedicated folder and commit of work to date. Recorded coursework-specific learning notes, original teaching code examples, research bibliography, experimental design, and retrospective dated session records. No change to official syllabus, weekly allocation, or mastery criteria. Official topic statuses remain unchanged because no independent gate evidence was established; known earlier state discrepancies are not silently promoted. Public repo: supplied notebooks, datasets and coursework materials not redistributed.
