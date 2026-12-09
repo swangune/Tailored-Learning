@@ -116,3 +116,7 @@ Provisional research question: To what extent can computationally economical han
 ## I. Targeted SVM selection evidence (2026-12-09)
 
 See [classifier selection decision](08-svm-selection.md) for the checked publisher/PubMed passages from Huang & Hu (2026), Kupidura, Kępa & Krawczyk (2024), and Petrovska et al. (2020), and their limitations. This targeted verification does not establish the remaining bibliography as verified; exact PDF page locations and full appraisal are outstanding.
+
+## J. HOG mathematical formulation (added 2026-12-09)
+
+- Ghaffari, S., Soleimani, P., Li, K.F. & Capson, D.W. (2020). *A Novel Hardware–Software Co-Design and Implementation of the HOG Algorithm*. Sensors, 20(19), article 5655. https://doi.org/10.3390/s20195655. [Publication record](https://pubmed.ncbi.nlm.nih.gov/33023233/). Peer-reviewed methodological reference for Section 3.3 of the coursework report. Reading locator from our prior discussion: §2.1, pp. 3–4, especially equations (1)–(4) for gradient components, magnitude and orientation. Bibliographic metadata rechecked on 2026-12-09; publisher and PMC full-text access failed during this update, so recheck the exact equation/page locators against the PDF before submission. Distinguish the paper's hardware-oriented HOG variant from the actual scikit-image implementation; do not use its performance results as evidence of aerial-scene classification accuracy.
