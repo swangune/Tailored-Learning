@@ -7,11 +7,11 @@ Compare handcrafted and learned feature representations for aerial scene classif
 
 | Model | Representation | Classification task |
 |---|---|---|
-| 1 | Histogram of Oriented Gradients (HOG) | Seven selected classes; proposed SVM |
-| 2 | Convolutional autoencoder (CAE) latent features | Same seven classes; proposed SVM |
+| 1 | Histogram of Oriented Gradients (HOG) | Seven selected classes; selected SVM |
+| 2 | Convolutional autoencoder (CAE) latent features | Same seven classes; selected SVM |
 | 3 | End-to-end convolutional neural network (CNN) | All 21 classes |
 
-The seven-class requirement and CNN requirement are supplied coursework requirements; the numbering of HOG versus CAE and shared SVM are our proposed experimental choices. PCA/LDA are optional. No results are claimed.
+The seven-class requirement and CNN requirement are supplied coursework requirements; the numbering of HOG versus CAE and shared SVM are our experimental choices. PCA/LDA are optional. No results are claimed.
 
 ## Index
 - [Data representation and preparation](01-data-preparation.md)
@@ -21,8 +21,11 @@ The seven-class requirement and CNN requirement are supplied coursework requirem
 - [Scientific experiments and academic report](05-experimental-design.md)
 - [Contemporary research bibliography and foundational textbook references](06-literature.md)
 - [Learning checkpoint and mastery evidence](07-learning-checkpoint.md)
+- [Evidence-based SVM classifier selection decision](08-svm-selection.md)
 
 ## Resume here
+The 2026-12-09 [SVM selection decision](08-svm-selection.md) supersedes the older next-topic recommendation below for this learner-directed coursework track: proceed with SVM theory and implementation after confirming seven-class feature arrays. The older checkpoint is retained as historical evidence, not a current mastery claim.
+
 Calculate the norm of [6, 8, 0], normalise the vector, verify its unit norm, then learn L2-Hys and undertake an unseen integrated HOG exercise. Next complete the stratified partition and feature extraction with the supplied notebook as implementation reference. Do not mark mastery complete yet.
 
 ## Source and distribution

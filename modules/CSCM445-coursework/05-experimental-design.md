@@ -20,6 +20,10 @@ Research question: How do handcrafted, unsupervised learned and supervised learn
 
 These are proposals, not completed experiments. Seven class identities, hyperparameters, final architectures, hardware and software environment remain open.
 
+## Classifier selection decision (2026-12-09)
+
+See [evidence-based SVM selection](08-svm-selection.md). SVM is the selected common classifier family, not a proven optimum. The earlier exhaustive comparison of classifier alternatives is deferred; kernel and regularisation choices remain open, and a limited alternative baseline may be justified by poor or unstable validation performance. Other experiment rows remain proposals.
+
 ## Evaluation and risks
 Report accuracy = correct predictions / total, per-class precision/recall/F1, macro F1 and confusion matrix with clear label ordering. Report feature dimensions, training/extraction/inference cost as relevant, CNN/CAE train-validation learning curves and reconstruction loss. Uniform random baselines: 1/7≈14.29%, 1/21≈4.76%. One prediction on the 70-image test set changes accuracy by 1/70≈1.43 percentage points; do not overinterpret small differences. Consider paired comparisons or uncertainty estimates if justified; never tune on test performance. Check spatial correlation, geographic leakage, class selection bias, low resolution and limited sample size. Published scores may use different splits, resolutions, external pretraining or augmentation; no direct leaderboard claims without comparable conditions.
 

@@ -1,0 +1,40 @@
+# 8. Classifier selection decision — SVM
+
+Date: 2026-12-09. Authorisation: learner requested an evidence-based defence of SVM to save time, then explicitly requested a commit. This is a coursework methodological decision, not an official syllabus change or a demonstration of mastery.
+
+## Decision and research objective
+
+Adopt support vector classification (SVC) as the common downstream classifier for HOG and convolutional autoencoder (CAE) features on the same seven selected classes. The research objective is to compare feature representations, not exhaustively rank classifiers. Retain all 21 classes for the separately required CNN. HOG and CAE are feature extractors; SVM is a classifier. The brief permits classification or clustering; SVM is our choice, not a requirement. The phrase "two groups" remains linguistically ambiguous; the two-model allocation supports a HOG/CAE comparison but does not exclude multiple CAE configurations.
+
+## Dataset-specific reasoning
+
+- Expected seven-class training matrix: 560 observations by 1,296 HOG features; 80 training observations per class, 70 validation and 70 test observations. The feature-to-observation ratio is about 2.31. These dimensions follow the verified master partition and descriptor configuration; the full batch extraction has not been independently verified by the tutor.
+- Regularised margin-based classification is a reasonable candidate when features outnumber observations. SVM avoids estimating/inverting a pooled feature covariance matrix and does not require Gaussian class-conditional distributions with common covariance. Linear and nonlinear kernels are available. This does not guarantee generalisation or superiority.
+- Labels are available, so supervised classification directly serves the discrimination objective. Unsupervised K-means/GMM answer a different question. A full-covariance GMM may be poorly conditioned in this setting.
+- LDA is a credible competing classifier. With p=1296 and N=560, K=7, the empirical pooled within-class scatter has rank at most N-K=553, hence is singular. SVD or shrinkage can address this; singularity does not disqualify LDA. The maximum discriminant subspace dimension is six. The learner has explored Fisher projection, multiclass scatter and covariance shrinkage; defer further LDA derivation to preserve the coursework time budget. PCA/LDA remain optional dimensionality-reduction experiments.
+- A common classifier family and matched observations reduce confounding. They do not isolate representation effects perfectly: interactions with kernels, scaling, latent dimension and tuning remain. Conclusions apply to the tested pipelines.
+
+## Evidence register
+
+Publication records and the specific HTML passages below were checked on 2026-12-09. These are paraphrases, not quotations. Exact PDF page locations and full critical appraisal remain outstanding; do not invent page numbers or cite beyond these passages. Contemporary research policy: 2020 onwards, older foundations separately.
+
+| Source and locator | Supported claim | Limitation |
+|---|---|---|
+| Huang, Q. & Hu, C. (2026). *Survey on remote sensing scene classification: from traditional methods to large generative AI models*. Journal of King Saud University Computer and Information Sciences, 38, article 268. [DOI](https://doi.org/10.1007/s44443-026-00694-7). Publisher HTML, section 3.2, subsection “Support vector machines and ensemble methods”; section 3.1 for HOG. | The survey describes SVM as useful for high-dimensional remote-sensing scene representations with restricted training data; HOG encodes structural information. | Secondary evidence drawing in part on older work; not a direct benchmark of our seven-class, low-resolution data. |
+| Kupidura, P., Kępa, A. & Krawczyk, P. (2024). *Comparative analysis of the performance of selected machine learning algorithms depending on the size of the training sample*. Reports on Geodesy and Geoinformatics, 118, 53–69. [DOI](https://doi.org/10.2478/rgg-2024-0015). [Publisher abstract](https://rgg.edu.pl/Comparative-analysis-of-the-performance-of-selected-machine-learning-algorithms-depending,191766,0,2.html). | In their comparison of RF, XGBoost and SVM, SVM performance was least sensitive to training-sample-size reduction; high gamma could cause overfitting. | Pixel-level classification on three Sentinel-2 images, five land-cover classes and 100–200,000 training pixels; indirect evidence, not whole-image scene classification. No transfer of accuracy values. |
+| Petrovska, B., Zdravevski, E., Lameski, P., Corizzo, R., Štajduhar, I. & Lerga, J. (2020). *Deep Learning for Feature Extraction in Remote Sensing: A Case-Study of Aerial Scene Classification*. Sensors, 20(14), article 3906. [DOI](https://doi.org/10.3390/s20143906). [PubMed abstract](https://pubmed.ncbi.nlm.nih.gov/32674254/). | Pretrained CNN features were reduced/concatenated and classified with SVM; evaluated on UC Merced and WHU-RS. Supports separating learned representation from classification. | Different feature extractor, external pretraining and experimental conditions; not evidence specifically for our CAE or that SVM is optimal. Coursework dataset provenance remains unconfirmed. |
+| [scikit-learn User Guide §1.4](https://scikit-learn.org/stable/modules/svm.html), introductory advantages/disadvantages and §1.4.1.1 multiclass classification (online documentation checked 2026-12-09). | Documents applicability to high-dimensional data, including p>N, available kernels, overfitting caution and SVC's one-versus-one multiclass training. | Software documentation, not a peer-reviewed application study. Record installed version for the experiment. |
+
+Foundational references (not contemporary benchmark evidence): Dalal & Triggs (2005), [DOI](https://doi.org/10.1109/CVPR.2005.177), HOG with linear SVM for human detection; Cortes & Vapnik (1995), [DOI](https://doi.org/10.1007/BF00994018), SVM theory; Hsu & Lin (2002), [DOI](https://doi.org/10.1109/72.991427), multiclass SVM. Bishop (2006), PRML §7.1 begins on printed p.326; multiclass §7.1.3 p.338 (textbook reading pointers, individual equations not rechecked here).
+
+## Implementation and falsification plan
+
+- Reuse the saved master partition indices and one reproducible seven-class selection for both pipelines. Confirm exact selected IDs, counts and label alignment before training.
+- Use scikit-learn SVC from the existing lab approach. Start with linear and RBF candidates; kernel, C, gamma and optional feature standardisation remain empirical choices. SVC trains 7*6/2=21 pairwise classifiers. Fit any scaler/PCA/LDA only on training data (inside each cross-validation fold when used); train CAE on training images only for this controlled comparison.
+- Use the same training/validation/test observations and comparable tuning budgets for both representations. Choose hyperparameters with training cross-validation or validation data, never test data. Evaluate held-out test data after choices are frozen. Report accuracy, macro F1, per-class metrics, confusion matrices and relevant computational cost. One correct prediction among 70 corresponds to about 1.43 percentage points.
+- Prefer the simpler configuration when evidence does not justify added complexity. If validation performance is poor, unstable or shows substantial overfitting, revisit feature representation and regularisation; a limited shrinkage-LDA or regularised logistic baseline (if permitted by module coverage) can challenge SVM. No exhaustive classifier search is presently required.
+- No model training, accuracy, runtime, empirical classifier superiority or optimality is claimed in this decision. No official mastery state or syllabus change.
+
+## Next step
+
+SVM mathematics: hyperplane, geometric margin, constrained optimisation, soft margin/C, kernels and multiclass strategy, followed by library implementation and verification. Preserve the existing 20-hour coursework scope; independent journal reading/appraisal remains outside it.

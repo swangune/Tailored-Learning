@@ -112,3 +112,7 @@ Start with Cheng et al. (2020), the 2023 review/meta-analysis, the 2024 comprehe
 For each paper record: complete citation/DOI, research question, method, assumptions, dataset and resolution, partition, external training data, metrics, computational cost, principal result, limitations, and exact claim/page useful for our report. Distinguish authors' results, our interpretation, and our own experimental results. Do not claim full-text appraisal until completed.
 
 Provisional research question: To what extent can computationally economical handcrafted and learned feature representations provide effective aerial scene classification under limited training data and reduced spatial resolution? Foundation models and transformers provide contemporary context, not additional required experiments. Harvard author–date citations are provisional pending the university's prescribed style.
+
+## I. Targeted SVM selection evidence (2026-12-09)
+
+See [classifier selection decision](08-svm-selection.md) for the checked publisher/PubMed passages from Huang & Hu (2026), Kupidura, Kępa & Krawczyk (2024), and Petrovska et al. (2020), and their limitations. This targeted verification does not establish the remaining bibliography as verified; exact PDF page locations and full appraisal are outstanding.
