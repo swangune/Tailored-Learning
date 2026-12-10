@@ -14,6 +14,6 @@ last_session_mode: "review"
 last_session_record: "sessions/2026-12-10-CSCM445-coursework.md"
 last_governance_check: 2026-12-10
 next_session_mode: "programming"
-next_action: "For learner-directed coursework, obtain CNN baseline recognition percentages, training/validation accuracy curves and test confusion matrix; then follow modules/CSCM445-coursework/09-hog-svm-optimisation.md and 10-cae-svm-optimisation.md (three new candidates each). For scheduled official study, resolve topic and evidence from progress and session history."
+next_action: "For learner-directed coursework, obtain CNN baseline recognition percentages, training/validation accuracy curves and test confusion matrix; then follow modules/CSCM445-coursework/09-hog-svm-optimisation.md 10-cae-svm-optimisation.md and 11-cnn-optimisation.md (three new candidates per model; nine total). For scheduled official study, resolve topic and evidence from progress and session history."
 governance_note: "Thursday remains Machine Learning. Coursework does not change official order, mastery or timetable. Prior FEM and K-means mastery evidence remains unchanged."
 coursework_track: "modules/CSCM445-coursework/README.md"

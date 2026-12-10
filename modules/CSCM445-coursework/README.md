@@ -24,10 +24,11 @@ The seven-class requirement and CNN requirement are supplied coursework requirem
 - [Evidence-based SVM classifier selection decision](08-svm-selection.md)
 - [Fixed-HOG SVM optimisation framework](09-hog-svm-optimisation.md)
 - [Fixed-CAE SVM optimisation framework](10-cae-svm-optimisation.md)
+- [CNN optimisation framework](11-cnn-optimisation.md)
 
 ## Resume here
 
-**2026-12-10 update:** HOG–SVM and CAE–SVM baseline results have been reported by the learner; CNN baseline evaluation code is prepared but results are pending. Complete CNN evaluation first, then follow the [fixed-HOG](09-hog-svm-optimisation.md) and [fixed-CAE](10-cae-svm-optimisation.md) frameworks, with exactly three new candidates per representation (baseline excluded). The earlier checkpoints below are historical, not the current coursework resume target. No new official mastery evidence.
+**2026-12-10 update:** HOG–SVM and CAE–SVM baseline results have been reported by the learner; CNN baseline evaluation code is prepared but results are pending. Complete CNN evaluation first, then follow the [fixed-HOG](09-hog-svm-optimisation.md), [fixed-CAE](10-cae-svm-optimisation.md) and [CNN](11-cnn-optimisation.md) frameworks: three new candidates per model, nine total (baselines excluded). The earlier checkpoints below are historical, not the current coursework resume target. No new official mastery evidence.
 
 The 2026-12-09 [SVM selection decision](08-svm-selection.md) supersedes the older next-topic recommendation below for this learner-directed coursework track: proceed with SVM theory and implementation after confirming seven-class feature arrays. The older checkpoint is retained as historical evidence, not a current mastery claim.
 

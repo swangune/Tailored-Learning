@@ -40,3 +40,7 @@ See [fixed-HOG SVM optimisation framework](09-hog-svm-optimisation.md). The HOG 
 ## 2026-12-10 — Three-candidate optimisation ceiling
 
 The learner limited the optimisation scope due to time constraints. Use HOG PCA, whitened PCA and LDA (H1–H3), and CAE PCA, spatial pyramid pooling and Bag of Convolutional Features (C1–C3). Existing baselines are controls, not additional candidates. Both extractors remain fixed for these experiments; no CAE retraining. This supersedes earlier optional CAE LDA/whitening and additional HOG variants. See [CAE framework](10-cae-svm-optimisation.md) for evaluation and conditional-CV limitations.
+
+## 2026-12-10 — Complete three-model optimisation scope
+
+CNN candidates: global average pooling, dropout and training-only right-angle rotation augmentation (N1–N3). See [CNN optimisation framework](11-cnn-optimisation.md) for parameter calculations, baseline convergence control, matched training budget/augmentation compute caveat, literature reading candidates and validation-based selection. Nine new candidates total across HOG, CAE and CNN; no combinations or additional families without explicit approval. Baseline CNN results still pending. No additional evaluation metrics.

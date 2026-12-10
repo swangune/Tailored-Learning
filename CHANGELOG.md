@@ -74,3 +74,7 @@ Learner instructed that HOG extraction cannot change and requested a commit of t
 ## 2026-12-10 — Fixed-CAE optimisation and time-budget decision
 
 Learner limited new optimisation candidates to three per representation and requested the recommended selection be committed. Recorded CAE PCA, spatial pyramid pooling and BoCF with the existing frozen encoder, retained HOG PCA/whitening/LDA, deferred other experiments, documented conditional CV limitations and updated the coursework resume point. No new experiment, syllabus, timetable or mastery change.
+
+## 2026-12-10 — CNN optimisation framework and final scope
+
+Learner requested a commit of the three selected CNN candidates: GAP, dropout and training-only right-angle rotation augmentation. Documented analytical parameter counts, literature candidates, validation-based selection and training-budget controls (including augmentation's effect on optimizer steps). Nine new candidates total across HOG, CAE and CNN, excluding controls. Baseline CNN evaluation remains the resume point. No new experiments, syllabus, timetable or mastery changes.
