@@ -8,3 +8,6 @@
 - Correction: loss is the neural-network training objective, not a requested performance evaluation measure. Preserve recognition-only evaluation and test-only confusion matrices. HOG must not be changed.
 - Mastery gate: no independent gate recorded; no official progress advancement.
 - Next session mode: programming/verification. Obtain CNN results, then follow the [approved fixed-HOG plan](../modules/CSCM445-coursework/09-hog-svm-optimisation.md). No new optimisation performed.
+
+## Subsequent same-day decision
+Selected three downstream optimisation candidates per representation (baseline excluded) due to the learner's time constraint: HOG PCA/whitened PCA/LDA; CAE PCA/spatial pyramid pooling/BoCF. Preserve both feature extractors. Reviewed the difference between conditional downstream CV and independent full-pipeline CV. See [CAE framework](../modules/CSCM445-coursework/10-cae-svm-optimisation.md). No implementation, additional model results or mastery gate evidence.

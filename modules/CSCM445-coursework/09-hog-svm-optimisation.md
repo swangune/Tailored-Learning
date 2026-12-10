@@ -28,7 +28,7 @@ Previous tuning selected C=10, gamma=0.001, RBF, with reported training CV accur
 
 Primary comparison: H0–H3. Candidate PCA dimensions 25, 50, 100, 200 (proposed, not adopted hyperparameters); adjust only within training-fold rank. Compare whitened and unwhitened at matching dimensions. Retune C and gamma on each representation with a comparable, prespecified budget; gamma='scale' changes with representation. SVD LDA is the initial choice for p>N; any alternative shrinkage-based projection must support transform and be justified separately.
 
-Secondary only if primary comparison warrants it: linear SVM-RFE (aggregate multiclass coefficients appropriately), exponential chi-squared or histogram-intersection SVM using original nonnegative HOG without StandardScaler. These are distinct downstream experiments, not mandatory or automatically combined. No claims of algorithmic novelty.
+Deferred outside the three-candidate time budget unless the learner explicitly authorises expansion: linear SVM-RFE (aggregate multiclass coefficients appropriately), exponential chi-squared or histogram-intersection SVM using original nonnegative HOG without StandardScaler. These are distinct downstream experiments, not mandatory or automatically combined. No claims of algorithmic novelty.
 
 ## Evaluation and stopping rule
 
@@ -36,7 +36,7 @@ Secondary only if primary comparison warrants it: linear SVM-RFE (aggregate mult
 - Select using mean CV recognition accuracy and fold variability, not test accuracy. A separate validation set may be used for a predeclared confirmation; do not repeatedly optimise against it. Retain the simpler control if gains are small or unstable. Freeze the selection and retain the original train-only fit for matched comparisons.
 - Report percentage correct recognition and row-normalised test confusion matrix (diagonal = class recall); record feature dimension, configuration and training recognition. Plot training recognition curves only for HOG/CAE under the coursework protocol. No loss, reconstruction metrics or extra evaluation metrics unless explicitly required later. Existing training-only sample-size curves do not establish generalisation behaviour.
 - The test set has already been inspected for baseline and previous tuning results. Do not treat it as a pristine never-seen holdout or use it for model selection. Evaluate the frozen candidate once and qualify final interpretation accordingly; independent new test data would be needed for a fresh unbiased assessment after repeated test exposure.
-- Complete CNN baseline evaluation when learner returns to the computer before running new optimisation experiments. Keep the four-page report and 20-hour core coursework scope. Consider applying the same downstream transforms to CAE for a matched comparison only after primary HOG experiments, if worthwhile.
+- Complete CNN baseline evaluation when learner returns to the computer before running new optimisation experiments. Keep the four-page report and 20-hour core coursework scope. CAE uses its own three-candidate [approved framework](10-cae-svm-optimisation.md), with PCA as the shared comparison.
 
 ## Reading candidates and evidence limitations
 

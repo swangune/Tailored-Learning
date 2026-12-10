@@ -70,3 +70,7 @@ Authorized by learner request to commit the evidence for choosing SVM and avoid 
 ## 2026-12-10 — Fixed-HOG optimisation decision
 
 Learner instructed that HOG extraction cannot change and requested a commit of the recommended framework. Recorded priority PCA, whitened PCA and LDA experiments, controlled CV and test-exposure limitations, recognition-only evaluation, reading candidates, and CNN-first resume point. No model modification, new experimental results, syllabus, timetable or mastery change.
+
+## 2026-12-10 — Fixed-CAE optimisation and time-budget decision
+
+Learner limited new optimisation candidates to three per representation and requested the recommended selection be committed. Recorded CAE PCA, spatial pyramid pooling and BoCF with the existing frozen encoder, retained HOG PCA/whitening/LDA, deferred other experiments, documented conditional CV limitations and updated the coursework resume point. No new experiment, syllabus, timetable or mastery change.

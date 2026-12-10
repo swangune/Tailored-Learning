@@ -36,3 +36,7 @@ Record dataset provenance, class mapping, exact split indices, preprocessing fit
 ## 2026-12-10 — Learner-approved optimisation and evaluation scope
 
 See [fixed-HOG SVM optimisation framework](09-hog-svm-optimisation.md). The HOG descriptor is frozen. Prioritise PCA, whitened PCA and LDA before SVM; other alternatives deferred. The learner has explicitly restricted evaluation to recognition percentages, training curves (training and validation accuracy vs epochs for CNN), and row-normalised test confusion matrices. This supersedes the earlier proposals above to evaluate reconstruction loss or additional metrics. Training loss remains required for network optimisation but is not separately evaluated or reported. CNN baseline results pending; no new optimisation run.
+
+## 2026-12-10 — Three-candidate optimisation ceiling
+
+The learner limited the optimisation scope due to time constraints. Use HOG PCA, whitened PCA and LDA (H1–H3), and CAE PCA, spatial pyramid pooling and Bag of Convolutional Features (C1–C3). Existing baselines are controls, not additional candidates. Both extractors remain fixed for these experiments; no CAE retraining. This supersedes earlier optional CAE LDA/whitening and additional HOG variants. See [CAE framework](10-cae-svm-optimisation.md) for evaluation and conditional-CV limitations.
