@@ -66,3 +66,7 @@ Authorized by learner instruction to focus research on peer-reviewed articles fr
 ## 2026-12-09 — Evidence-based SVM selection for coursework
 
 Authorized by learner request to commit the evidence for choosing SVM and avoid unnecessary expansion into alternative classifier derivations. Added a traceable methodological decision with three checked contemporary publication passages, mathematical suitability, alternatives, limitations and falsification criteria. Linked it from the coursework index, experiment design and bibliography. No empirical superiority, training results or official mastery advancement claimed. No change to syllabus or timetable.
+
+## 2026-12-10 — Fixed-HOG optimisation decision
+
+Learner instructed that HOG extraction cannot change and requested a commit of the recommended framework. Recorded priority PCA, whitened PCA and LDA experiments, controlled CV and test-exposure limitations, recognition-only evaluation, reading candidates, and CNN-first resume point. No model modification, new experimental results, syllabus, timetable or mastery change.

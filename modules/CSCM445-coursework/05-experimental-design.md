@@ -32,3 +32,7 @@ Use IMRaD structure (adapt to assessment instructions): abstract; introduction a
 
 ## Research log expectations
 Record dataset provenance, class mapping, exact split indices, preprocessing fit scope, model architecture and configuration, random seeds, software versions, metrics, computational conditions and experiment results as they become available. Maintain separate baseline and optimised models. The only measured descriptor result currently is the single-sample HOG shape/finite check.
+
+## 2026-12-10 — Learner-approved optimisation and evaluation scope
+
+See [fixed-HOG SVM optimisation framework](09-hog-svm-optimisation.md). The HOG descriptor is frozen. Prioritise PCA, whitened PCA and LDA before SVM; other alternatives deferred. The learner has explicitly restricted evaluation to recognition percentages, training curves (training and validation accuracy vs epochs for CNN), and row-normalised test confusion matrices. This supersedes the earlier proposals above to evaluate reconstruction loss or additional metrics. Training loss remains required for network optimisation but is not separately evaluated or reported. CNN baseline results pending; no new optimisation run.

@@ -1,19 +1,19 @@
-current_date: 2026-12-08
-current_day: Tuesday
+current_date: 2026-12-10
+current_day: Thursday
 academic_year: 2026-2027
-scheduled_module: "FEM & Structural Dynamics"
+scheduled_module: "CSCM445 Machine Learning"
 scheduled_module_status: locked_by_governed_weekly_timetable
 actual_session_module: "CSCM445 Machine Learning"
-actual_session_status: "learner_directed_off_schedule_coursework_review"
+actual_session_status: "learner_directed_coursework_review"
 session_status: closed
 # Official syllabus progression is not changed by coursework.
 active_official_topic: null
 active_official_order: null
 active_foundation_bridge: "Coursework image representation and HOG; assessment-specific, not a new syllabus item"
 last_session_mode: "review"
-last_session_record: "sessions/2026-12-08-CSCM445-coursework.md"
-last_governance_check: 2026-12-08
-next_session_mode: "theory"
-next_action: "For learner-directed coursework, resume norm of [6,8,0], L2-Hys, independent HOG transfer, then full split and HOG implementation. For scheduled study, resolve the official topic and evidence from progress and session history."
-governance_note: "Tuesday remains FEM. Coursework does not change official order or timetable. The prior FEM topic and pending review are retained in state/progress.csv and sessions/2026-10-07-FEM.md. Prior K-means implementation/mastery remains outstanding."
+last_session_record: "sessions/2026-12-10-CSCM445-coursework.md"
+last_governance_check: 2026-12-10
+next_session_mode: "programming"
+next_action: "For learner-directed coursework, obtain CNN baseline recognition percentages, training/validation accuracy curves and test confusion matrix; then follow modules/CSCM445-coursework/09-hog-svm-optimisation.md. For scheduled official study, resolve topic and evidence from progress and session history."
+governance_note: "Thursday remains Machine Learning. Coursework does not change official order, mastery or timetable. Prior FEM and K-means mastery evidence remains unchanged."
 coursework_track: "modules/CSCM445-coursework/README.md"
